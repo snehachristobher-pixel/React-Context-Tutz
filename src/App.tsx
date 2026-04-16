@@ -1,4 +1,4 @@
-import { Routes, Route } from "react-router";
+import { Routes, Route } from "react-router-dom";
 import TaskTracker from "./pages/TaskTracker";
 import Tags from "./pages/Tags";
 import Archived from "./pages/Archived";

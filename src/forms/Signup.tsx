@@ -2,7 +2,7 @@ import { Formik } from "formik";
 import { validateEmail, validatePassword } from "../utils/validations";
 import FormInput from "../elements/FormInput";
 import { Button } from "flowbite-react";
-import { Link } from "react-router";
+import { Link } from "react-router-dom";
 
 function Signup() {
   return (
